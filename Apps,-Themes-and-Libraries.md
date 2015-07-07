@@ -1,7 +1,7 @@
 ### Pushtape
 * [Pushtape Audio](https://github.com/Pushtape/pushtape_audio)
 * [Pushtape Core](https://github.com/Pushtape/pushtape_core)
-* [Pushtape Designer](https://github.com/gusaus/pushtape_designer)
+* [Pushtape Designer](https://github.com/Pushtape/pushtape_designer)
 * [Pushtape Discography](https://github.com/Pushtape/pushtape_discography)
 * [Pushtape Events](https://github.com/Pushtape/pushtape_events)
 * [Pushtape News](https://github.com/Pushtape/pushtape_news)
@@ -25,4 +25,4 @@
 * [Panopoly WYSIWYG](http://drupal.org/project/panopoly_wysiwyg)
 
 ### Themes
-* [Pushtape Bootstrap](https://github.com/gusaus/pushtape_bootstrap)
+* [Pushtape Bootstrap](https://github.com/Pushtape/pushtape_bootstrap)
