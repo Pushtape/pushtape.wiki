@@ -1,3 +1,5 @@
+The following features are included in the [Pushtape Panels](https://github.com/Pushtape/pushtape) branch -
+
 ### Pushtape
 * [Pushtape Audio](https://github.com/Pushtape/pushtape_audio)
 * [Pushtape Core](https://github.com/Pushtape/pushtape_core)
